@@ -47,4 +47,5 @@
 # Сортировка перемешиванием: 3 7 15 19 42 88 
 
 # Андреев Кирилл Вячеславович 6104-090301D
-
+Сортировка пузырьком:
+https://www.bing.com/images/search?view=detailV2&ccid=qAbzyS7E&id=A9227B825135FF657653F31E19BCFA2EF814EA1B&thid=OIP.qAbzyS7EBIddUTnyWqiR0QHaH0&mediaurl=https%3a%2f%2fhelpiks.org%2fhelpiksorg%2fbaza7%2f170641383433.files%2fimage279.png&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.a806f3c92ec404875d5139f25aa891d1%3frik%3dG%252boU%252bC76vBke8w%26pid%3dImgRaw%26r%3d0&exph=986&expw=933&q=%d1%81%d1%85%d0%b5%d0%bc%d0%b0+%d0%bf%d1%83%d0%b7%d1%8b%d1%80%d1%8c%d0%ba%d0%be%d0%b2%d0%be%d0%b9+%d1%81%d0%be%d1%80%d1%82%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8+%d1%84%d0%be%d1%82%d0%be+%d0%bd%d0%b0+%d0%a1%23&mode=overlay&FORM=IQFRBA&ck=E4A3FD2B7EB46212601CA552D1D85327&selectedIndex=0&idpp=serp&ajaxhist=0&ajaxserp=0
